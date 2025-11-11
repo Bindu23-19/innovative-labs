@@ -18,8 +18,8 @@ It includes the **hero section**, responsive layout, and styled form — ready f
 1. **Extract the ZIP**
 
    ```bash
-   unzip hero-replica-final.zip
-   cd hero-replica-final
+   unzip innovative labs
+   cd innovative labs
    ```
 
 2. **Install dependencies**
